@@ -1,0 +1,22 @@
+{
+  "created_by": "trader-entry",
+  "symbol": "FLNC",
+  "setup": "level",
+  "side": "buy",
+  "date": "2026-12-17",
+  "status": "triggered",
+  "time": "10:10 AM",
+  "bar_start": "10:05",
+  "bar_index": 7,
+  "price": 6.68,
+  "level": 6.65,
+  "interval": "5m",
+  "opening_range": {
+    "high": 6.51,
+    "low": 6.37,
+    "minutes": 15
+  },
+  "source": "yahoo",
+  "checked_at": "2026-12-17T15:17:18Z",
+  "reason": "the 10:05 bar closed above the level"
+}
