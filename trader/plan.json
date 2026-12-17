@@ -1,0 +1,28 @@
+{
+  "created_by": "trader-exit",
+  "symbol": "FLNC",
+  "side": "buy",
+  "date": "2026-12-17",
+  "setup": "level",
+  "entry": 6.68,
+  "entry_time": "10:10 AM",
+  "entry_bar": 7,
+  "interval": "5m",
+  "opening_range": {
+    "high": 6.51,
+    "low": 6.37,
+    "minutes": 15
+  },
+  "stop": 6.44,
+  "stop_rule": "or_mid",
+  "stop_label": "opening-range midpoint",
+  "target": 7.0,
+  "target_r": 1.33,
+  "target_label": "your price (1.33R)",
+  "risk_per_share": 0.24,
+  "reward_risk": 1.33,
+  "flat_by": "15:55",
+  "stop_detail": "($6.51 + $6.37) / 2 = $6.44",
+  "created_at": "2026-12-17T15:20:10Z",
+  "note": "A stop is a plan, not a guarantee: a gap or a fast market can fill past it."
+}
